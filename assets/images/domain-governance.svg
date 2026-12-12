@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <rect width="800" height="1000" fill="#F3EFE7"/>
+  <defs>
+    <radialGradient id="govGlowLight" cx="50%" cy="46%" r="45%">
+      <stop offset="0%" stop-color="#DFD1BA" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F3EFE7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#govGlowLight)"/>
+  <path d="M400 170 L640 270 V490 C640 650 535 775 400 830 C265 775 160 650 160 490 V270 L400 170 Z" stroke="#B8AA95" stroke-width="1.5" fill="#FAFAF8" fill-opacity="0.75"/>
+  <path d="M400 245 L570 315 V485 C570 605 495 695 400 740 C305 695 230 605 230 485 V315 L400 245 Z" stroke="#8A5A2B" stroke-opacity="0.5" stroke-width="1.5"/>
+  <circle cx="400" cy="480" r="84" stroke="#181715" stroke-opacity="0.25"/>
+  <polyline points="362,480 390,508 444,448" stroke="#8A5A2B" stroke-width="3" stroke-linecap="square"/>
+  <text x="64" y="88" fill="#6B6459" font-family="monospace" font-size="14" letter-spacing="3">DOMAIN 03 // GOVERNANCE &amp; CONTROLS</text>
+</svg>

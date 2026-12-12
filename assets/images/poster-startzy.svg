@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+  <rect width="1200" height="900" fill="#F3EFE7"/>
+  <g stroke="#B8AA95" stroke-width="1.4">
+    <polygon points="600,140 960,340 960,720 240,720 240,340" fill="#FAFAF8" fill-opacity="0.55"/>
+    <polygon points="600,230 860,375 860,650 340,650 340,375" stroke="#8A5A2B" stroke-opacity="0.45"/>
+    <line x1="240" y1="340" x2="960" y2="720"/>
+    <line x1="960" y1="340" x2="240" y2="720"/>
+  </g>
+  <text x="100" y="96" fill="#6B6459" font-family="monospace" font-size="14" letter-spacing="4">CASE POSTER 03 // DESIGN THINKING ENGINE</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <rect width="800" height="1000" fill="#F3EFE7"/>
+  <defs>
+    <linearGradient id="seGradLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFD1BA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FAFAF8" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#E2D9C9" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="1000"/>
+    <line x1="240" y1="0" x2="240" y2="1000"/>
+    <line x1="400" y1="0" x2="400" y2="1000"/>
+    <line x1="560" y1="0" x2="560" y2="1000"/>
+    <line x1="720" y1="0" x2="720" y2="1000"/>
+  </g>
+  <g stroke="#B8AA95" stroke-width="1.4">
+    <rect x="140" y="190" width="520" height="140" fill="url(#seGradLight)"/>
+    <rect x="140" y="390" width="520" height="140" fill="#FAFAF8" fill-opacity="0.85"/>
+    <rect x="140" y="590" width="520" height="140" fill="#FAFAF8" fill-opacity="0.85"/>
+  </g>
+  <g stroke="#8A5A2B" stroke-width="1.5">
+    <line x1="400" y1="330" x2="400" y2="390"/>
+    <line x1="400" y1="530" x2="400" y2="590"/>
+    <rect x="175" y="225" width="80" height="12" fill="#8A5A2B" fill-opacity="0.35"/>
+    <rect x="175" y="425" width="120" height="12" fill="#181715" fill-opacity="0.18"/>
+    <rect x="175" y="625" width="96" height="12" fill="#8A5A2B" fill-opacity="0.25"/>
+  </g>
+  <text x="64" y="88" fill="#6B6459" font-family="monospace" font-size="14" letter-spacing="3">DOMAIN 02 // FULL-STACK ARCHITECTURE</text>
+</svg>

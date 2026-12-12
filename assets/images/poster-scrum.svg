@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+  <rect width="1200" height="900" fill="#F3EFE7"/>
+  <g stroke="#B8AA95" stroke-width="1.4">
+    <circle cx="320" cy="300" r="90" fill="#FAFAF8" fill-opacity="0.6"/>
+    <circle cx="880" cy="300" r="90" fill="#FAFAF8" fill-opacity="0.6"/>
+    <circle cx="600" cy="600" r="110" fill="#FAFAF8" fill-opacity="0.6"/>
+    <path d="M410 300 H790 M375 375 L525 525 M825 375 L675 525" stroke="#8A5A2B" stroke-opacity="0.5"/>
+  </g>
+  <g fill="#8A5A2B" fill-opacity="0.55">
+    <circle cx="320" cy="300" r="8"/>
+    <circle cx="880" cy="300" r="8"/>
+    <circle cx="600" cy="600" r="10"/>
+  </g>
+  <text x="100" y="96" fill="#6B6459" font-family="monospace" font-size="14" letter-spacing="4">CASE POSTER 02 // AGENTIC WORKFLOW GRAPH</text>
+</svg>

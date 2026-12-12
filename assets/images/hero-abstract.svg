@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" fill="none">
+  <rect width="1200" height="1200" fill="#FAFAF8"/>
+  <defs>
+    <radialGradient id="heroGlowLight" cx="55%" cy="45%" r="52%">
+      <stop offset="0%" stop-color="#DFD3BE" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#EDE6D8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FAFAF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassEdgeLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181715" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#8A5A2B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C8B9A2" stop-opacity="0.2"/>
+    </linearGradient>
+    <pattern id="microGridLight" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" stroke="#DFD7C8" stroke-width="1" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#microGridLight)"/>
+  <circle cx="660" cy="540" r="520" fill="url(#heroGlowLight)"/>
+  <g stroke="#B8AA94" stroke-width="1.2">
+    <circle cx="620" cy="580" r="420" stroke-dasharray="4 8"/>
+    <circle cx="620" cy="580" r="320" stroke-opacity="0.7"/>
+    <circle cx="620" cy="580" r="220" stroke="#8A5A2B" stroke-opacity="0.45"/>
+    <circle cx="620" cy="580" r="110" stroke-opacity="0.85"/>
+  </g>
+  <g stroke="url(#glassEdgeLight)" stroke-width="1.5">
+    <polygon points="620,160 980,370 980,790 620,1000 260,790 260,370" fill="#F3EFE7" fill-opacity="0.55"/>
+    <polygon points="620,250 900,415 900,745 620,910 340,745 340,415" fill="none"/>
+    <line x1="620" y1="160" x2="620" y2="1000"/>
+    <line x1="260" y1="370" x2="980" y2="790"/>
+    <line x1="980" y1="370" x2="260" y2="790"/>
+  </g>
+  <g fill="#8A5A2B">
+    <circle cx="620" cy="160" r="5"/>
+    <circle cx="980" cy="370" r="5"/>
+    <circle cx="980" cy="790" r="5"/>
+    <circle cx="620" cy="1000" r="5"/>
+    <circle cx="260" cy="790" r="5"/>
+    <circle cx="260" cy="370" r="5"/>
+    <circle cx="620" cy="580" r="8"/>
+  </g>
+  <g stroke="#8A5A2B" stroke-opacity="0.3" stroke-width="1">
+    <line x1="120" y1="580" x2="1080" y2="580"/>
+    <line x1="620" y1="80" x2="620" y2="1080"/>
+  </g>
+  <text x="90" y="1120" fill="#8C8272" font-family="monospace" font-size="14" letter-spacing="4">SYS.ARCH // ABSTRACT-00 // 12-COL MATRIX</text>
+</svg>

@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mugilan GC — AI Engineer, Full Stack Developer &amp; Technology Risk Analyst</title>
+    <meta
+      name="description"
+      content="Personal engineering portfolio of Mugilan GC — Artificial Intelligence &amp; Machine Learning graduate, AI &amp; Full Stack Developer, and Technology Risk Analyst at EY in Coimbatore, India."
+    />
+    <meta name="author" content="Mugilan GC" />
+    <meta name="theme-color" content="#FAFAF8" />
+    <link rel="canonical" href="https://thisismugil.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Mugilan GC — AI Engineer, Full Stack Developer &amp; Technology Risk Analyst"
+    />
+    <meta
+      property="og:description"
+      content="Building intelligent, scalable, and trustworthy digital systems at the intersection of artificial intelligence, software engineering, and technology governance."
+    />
+    <meta property="og:url" content="https://thisismugil.github.io/" />
+    <meta property="og:site_name" content="MUGILAN GC — PORTFOLIO V7 EDITION" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Mugilan GC — AI Engineer, Full Stack Developer &amp; Technology Risk Analyst"
+    />
+    <meta
+      name="twitter:description"
+      content="Portfolio V7 Edition — Agentic AI, RAG architectures, full-stack engineering, and technology governance."
+    />
+
+    <!-- Typography: Inter & Geist Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "brand-canvas": "#FAFAF8",
+              "brand-beige": "#F3EFE7",
+              "brand-sand": "#E7DFD0",
+              "brand-ink": "#181715",
+              "brand-muted": "#5C564C",
+              "brand-border": "#DED6C8",
+              "brand-accent": "#8A5A2B",
+            },
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+              mono: ['"Geist Mono"', "ui-monospace", "SFMono-Regular", "monospace"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Iconify (Lucide icon web component) & UnicornStudio -->
+    <script
+      src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.34/dist/unicornStudio.umd.js"
+      defer
+    ></script>
+
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Schema.org Person Structured Data (verified data only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mugilan GC",
+        "url": "https://thisismugil.github.io/",
+        "email": "mailto:mugil1206@gmail.com",
+        "jobTitle": "Technology Risk Analyst",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "EY"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "SNS College of Technology"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Coimbatore",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/thisismugil",
+          "https://www.linkedin.com/in/mugilangc12",
+          "https://leetcode.com/u/thisismugil"
+        ],
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "Retrieval-Augmented Generation",
+          "Agentic AI",
+          "Full Stack Development",
+          "FastAPI",
+          "Next.js",
+          "Technology Risk",
+          "IT Governance"
+        ]
+      }
+    </script>
+  </head>
+
+  <body class="bg-brand-canvas text-brand-ink font-sans selection:bg-brand-ink selection:text-brand-canvas">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Fixed 12-Column Architectural Background Grid Overlay -->
+    <div
+      class="fixed inset-0 z-0 pointer-events-none grid grid-cols-4 sm:grid-cols-6 lg:grid-cols-12 max-w-[1600px] mx-auto px-4 sm:px-8"
+      aria-hidden="true"
+    >
+      <div class="border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden sm:block border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden sm:block border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden lg:block border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden lg:block border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden lg:block border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden lg:block border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden lg:block border-r border-brand-ink/[0.06] h-full"></div>
+      <div class="hidden lg:block border-r border-brand-ink/[0.06] h-full"></div>
+    </div>
+
+    <!-- Fixed Header Navigation -->
+    <header
+      class="fixed top-0 inset-x-0 h-20 z-50 backdrop-blur-md bg-brand-canvas/90 border-b border-brand-border"
+    >
+      <div class="max-w-[1600px] mx-auto h-full px-4 sm:px-8 flex items-center justify-between gap-4">
+        <!-- Left: Monogram + Edition -->
+        <div class="flex items-center gap-4 min-w-0">
+          <a
+            href="#home"
+            class="inline-flex items-center gap-2.5 text-xl font-bold tracking-tighter text-brand-ink hover:text-brand-accent transition-colors"
+            aria-label="Mugilan GC Home"
+          >
+            <span>MG<span class="text-brand-accent">.</span></span>
+          </a>
+          <span
+            class="hidden xl:inline-block font-mono text-[11px] tracking-[0.2em] uppercase text-brand-muted border-l border-brand-border pl-4"
+          >
+            PORTFOLIO — V7 EDITION
+          </span>
+        </div>
+
+        <!-- Center: Editorial Numbered Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 xl:gap-8">
+          <a
+            href="#home"
+            class="nav-link font-mono text-xs uppercase tracking-[0.14em] text-brand-ink/80 hover:text-brand-accent transition-colors inline-flex items-center gap-1.5"
+          >
+            <span class="text-brand-accent">01</span> Home
+          </a>
+          <a
+            href="#work"
+            class="nav-link font-mono text-xs uppercase tracking-[0.14em] text-brand-ink/80 hover:text-brand-accent transition-colors inline-flex items-center gap-1.5"
+          >
+            <span class="text-brand-accent">02</span> Work
+          </a>
+          <a
+            href="#expertise"
+            class="nav-link font-mono text-xs uppercase tracking-[0.14em] text-brand-ink/80 hover:text-brand-accent transition-colors inline-flex items-center gap-1.5"
+          >
+            <span class="text-brand-accent">03</span> Expertise
+          </a>
+          <a
+            href="#experience"
+            class="nav-link font-mono text-xs uppercase tracking-[0.14em] text-brand-ink/80 hover:text-brand-accent transition-colors inline-flex items-center gap-1.5"
+          >
+            <span class="text-brand-accent">04</span> Experience
+          </a>
+          <a
+            href="#research"
+            class="nav-link font-mono text-xs uppercase tracking-[0.14em] text-brand-ink/80 hover:text-brand-accent transition-colors inline-flex items-center gap-1.5"
+          >
+            <span class="text-brand-accent">05</span> Research
+          </a>
+          <a
+            href="#contact"
+            class="nav-link font-mono text-xs uppercase tracking-[0.14em] text-brand-ink/80 hover:text-brand-accent transition-colors inline-flex items-center gap-1.5"
+          >
+            <span class="text-brand-accent">06</span> Contact
+          </a>
+        </nav>
+
+        <!-- Right: Resume Action, Project Explorer Trigger, Menu Drawer Trigger -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            type="button"
+            data-open-resume
+            class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 border border-brand-border bg-brand-beige hover:border-brand-accent hover:text-brand-accent font-mono text-xs uppercase tracking-[0.14em] text-brand-ink transition-colors"
+          >
+            <iconify-icon icon="lucide:file-text" width="14" height="14" aria-hidden="true"></iconify-icon>
+            <span>Resume</span>
+          </button>
+
+          <button
+            type="button"
+            id="explorerToggle"
+            aria-label="Open Project Explorer"
+            aria-controls="projectExplorerSidebar"
+            aria-expanded="false"
+            class="relative inline-flex items-center justify-center w-10 h-10 border border-brand-border bg-brand-beige hover:border-brand-accent text-brand-ink hover:text-brand-accent transition-colors"
+            title="Project Explorer"
+          >
+            <iconify-icon icon="lucide:layers" width="18" height="18" aria-hidden="true"></iconify-icon>
+            <span
+              id="explorerCountBadge"
+              class="absolute -top-1.5 -right-1.5 min-w-[18px] h-[18px] px-1 bg-brand-ink text-brand-canvas font-mono text-[10px] font-bold flex items-center justify-center"
+            >
+              11
+            </span>
+          </button>
+
+          <button
+            type="button"
+            id="menuToggle"
+            aria-label="Open Navigation Menu"
+            aria-controls="navSidebar"
+            aria-expanded="false"
+            class="inline-flex items-center justify-center w-10 h-10 border border-brand-border bg-brand-beige hover:border-brand-accent text-brand-ink hover:text-brand-accent transition-colors"
+            title="Menu"
+          >
+            <iconify-icon icon="lucide:menu" width="18" height="18" aria-hidden="true"></iconify-icon>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Left Navigation Sidebar (w-80, -translate-x-full) -->
+    <div
+      id="navBackdrop"
+      class="fixed inset-0 z-50 bg-brand-ink/35 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"
+      aria-hidden="true"
+    ></div>
+    <aside
+      id="navSidebar"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Navigation Menu"
+      aria-hidden="true"
+      class="fixed top-0 left-0 bottom-0 w-80 max-w-[88vw] z-50 bg-brand-canvas border-r border-brand-border -translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between overflow-y-auto custom-scrollbar"
+    >
+      <div>
+        <div class="h-20 px-6 border-b border-brand-border bg-brand-beige/60 flex items-center justify-between">
+          <span class="font-mono text-xs uppercase tracking-[0.2em] text-brand-muted">
+            NAV // MG.V7
+          </span>
+          <button
+            type="button"
+            id="closeMenu"
+            aria-label="Close Navigation Menu"
+            class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+          >
+            <iconify-icon icon="lucide:x" width="18" height="18" aria-hidden="true"></iconify-icon>
+          </button>
+        </div>
+
+        <nav aria-label="Sidebar Navigation" class="p-6 space-y-1 border-b border-brand-border">
+          <a
+            href="#home"
+            data-sidebar-link
+            class="flex items-center justify-between py-3 px-3 border border-transparent hover:border-brand-border hover:bg-brand-beige font-mono text-sm uppercase tracking-[0.14em] text-brand-ink hover:text-brand-accent transition-colors"
+          >
+            <span><span class="text-brand-accent mr-3">01</span> Home</span>
+            <iconify-icon icon="lucide:arrow-up-right" width="14" height="14" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="#work"
+            data-sidebar-link
+            class="flex items-center justify-between py-3 px-3 border border-transparent hover:border-brand-border hover:bg-brand-beige font-mono text-sm uppercase tracking-[0.14em] text-brand-ink hover:text-brand-accent transition-colors"
+          >
+            <span><span class="text-brand-accent mr-3">02</span> Work</span>
+            <iconify-icon icon="lucide:arrow-up-right" width="14" height="14" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="#expertise"
+            data-sidebar-link
+            class="flex items-center justify-between py-3 px-3 border border-transparent hover:border-brand-border hover:bg-brand-beige font-mono text-sm uppercase tracking-[0.14em] text-brand-ink hover:text-brand-accent transition-colors"
+          >
+            <span><span class="text-brand-accent mr-3">03</span> Expertise</span>
+            <iconify-icon icon="lucide:arrow-up-right" width="14" height="14" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="#experience"
+            data-sidebar-link
+            class="flex items-center justify-between py-3 px-3 border border-transparent hover:border-brand-border hover:bg-brand-beige font-mono text-sm uppercase tracking-[0.14em] text-brand-ink hover:text-brand-accent transition-colors"
+          >
+            <span><span class="text-brand-accent mr-3">04</span> Experience</span>
+            <iconify-icon icon="lucide:arrow-up-right" width="14" height="14" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="#research"
+            data-sidebar-link
+            class="flex items-center justify-between py-3 px-3 border border-transparent hover:border-brand-border hover:bg-brand-beige font-mono text-sm uppercase tracking-[0.14em] text-brand-ink hover:text-brand-accent transition-colors"
+          >
+            <span><span class="text-brand-accent mr-3">05</span> Research</span>
+            <iconify-icon icon="lucide:arrow-up-right" width="14" height="14" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="#github"
+            data-sidebar-link
+            class="flex items-center justify-between py-3 px-3 border border-transparent hover:border-brand-border hover:bg-brand-beige font-mono text-sm uppercase tracking-[0.14em] text-brand-ink hover:text-brand-accent transition-colors"
+          >
+            <span><span class="text-brand-accent mr-3">06</span> Open Source</span>
+            <iconify-icon icon="lucide:arrow-up-right" width="14" height="14" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="#contact"
+            data-sidebar-link
+            class="flex items-center justify-between py-3 px-3 border border-transparent hover:border-brand-border hover:bg-brand-beige font-mono text-sm uppercase tracking-[0.14em] text-brand-ink hover:text-brand-accent transition-colors"
+          >
+            <span><span class="text-brand-accent mr-3">07</span> Contact</span>
+            <iconify-icon icon="lucide:arrow-up-right" width="14" height="14" aria-hidden="true"></iconify-icon>
+          </a>
+        </nav>
+
+        <div class="p-6 space-y-3">
+          <button
+            type="button"
+            data-open-resume
+            class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 bg-brand-ink text-brand-canvas font-mono text-xs font-semibold uppercase tracking-[0.16em] hover:bg-brand-accent transition-colors"
+          >
+            <iconify-icon icon="lucide:file-down" width="15" height="15" aria-hidden="true"></iconify-icon>
+            <span>View &amp; Download Resume</span>
+          </button>
+
+          <button
+            type="button"
+            id="sidebarOpenExplorer"
+            class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 border border-brand-border bg-brand-beige text-brand-ink font-mono text-xs uppercase tracking-[0.16em] hover:border-brand-accent hover:text-brand-accent transition-colors"
+          >
+            <iconify-icon icon="lucide:layers" width="15" height="15" aria-hidden="true"></iconify-icon>
+            <span>Open Project Explorer</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="p-6 border-t border-brand-border bg-brand-beige/50 space-y-4">
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-muted mb-1">
+            Direct Contact
+          </p>
+          <a
+            href="mailto:mugil1206@gmail.com"
+            class="text-sm font-medium text-brand-ink hover:text-brand-accent transition-colors break-all"
+          >
+            mugil1206@gmail.com
+          </a>
+          <p class="font-mono text-xs text-brand-muted mt-1">Coimbatore, Tamil Nadu, India</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="https://github.com/thisismugil"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub Profile"
+            class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+          >
+            <iconify-icon icon="lucide:github" width="16" height="16" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/mugilangc12"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile"
+            class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+          >
+            <iconify-icon icon="lucide:linkedin" width="16" height="16" aria-hidden="true"></iconify-icon>
+          </a>
+          <a
+            href="https://leetcode.com/u/thisismugil"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LeetCode Profile"
+            class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+          >
+            <iconify-icon icon="lucide:code-2" width="16" height="16" aria-hidden="true"></iconify-icon>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Project Explorer Sidebar (w-96, translate-x-full) -->
+    <div
+      id="explorerBackdrop"
+      class="fixed inset-0 z-50 bg-brand-ink/35 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"
+      aria-hidden="true"
+    ></div>
+    <aside
+      id="projectExplorerSidebar"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project Explorer"
+      aria-hidden="true"
+      class="fixed top-0 right-0 bottom-0 w-96 max-w-[92vw] z-50 bg-brand-canvas border-l border-brand-border translate-x-full transition-transform duration-300 ease-out flex flex-col"
+    >
+      <div class="h-20 px-6 border-b border-brand-border bg-brand-beige/60 flex items-center justify-between shrink-0">
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-accent">
+            ARCHIVE // INDEX
+          </p>
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-brand-ink">
+            Project Explorer
+          </h2>
+        </div>
+        <button
+          type="button"
+          id="closeExplorer"
+          aria-label="Close Project Explorer"
+          class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+        >
+          <iconify-icon icon="lucide:x" width="18" height="18" aria-hidden="true"></iconify-icon>
+        </button>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="p-4 border-b border-brand-border bg-brand-beige/35 shrink-0">
+        <div
+          id="explorerFilters"
+          class="flex flex-wrap gap-1.5"
+          role="group"
+          aria-label="Filter projects by category"
+        >
+          <button
+            type="button"
+            data-filter="All Projects"
+            class="explorer-filter-btn px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-wider border border-brand-ink bg-brand-ink text-brand-canvas font-semibold transition-colors"
+          >
+            All Projects
+          </button>
+          <button
+            type="button"
+            data-filter="Artificial Intelligence"
+            class="explorer-filter-btn px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-wider border border-brand-border bg-brand-beige text-brand-ink hover:border-brand-accent hover:text-brand-accent transition-colors"
+          >
+            Artificial Intelligence
+          </button>
+          <button
+            type="button"
+            data-filter="Full Stack"
+            class="explorer-filter-btn px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-wider border border-brand-border bg-brand-beige text-brand-ink hover:border-brand-accent hover:text-brand-accent transition-colors"
+          >
+            Full Stack
+          </button>
+          <button
+            type="button"
+            data-filter="Research"
+            class="explorer-filter-btn px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-wider border border-brand-border bg-brand-beige text-brand-ink hover:border-brand-accent hover:text-brand-accent transition-colors"
+          >
+            Research
+          </button>
+          <button
+            type="button"
+            data-filter="Open Source"
+            class="explorer-filter-btn px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-wider border border-brand-border bg-brand-beige text-brand-ink hover:border-brand-accent hover:text-brand-accent transition-colors"
+          >
+            Open Source
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable Project Cards -->
+      <div
+        id="explorerProjectList"
+        class="flex-1 overflow-y-auto custom-scrollbar divide-y divide-brand-border"
+      ></div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-content" class="relative z-10 pt-20">
+      <!-- =========================================================
+           SECTION 01: HERO
+           ========================================================= -->
+      <section
+        id="home"
+        class="relative min-h-[calc(100vh-5rem)] border-b border-brand-border overflow-hidden flex items-center"
+      >
+        <!-- Decorative Hero Abstract Artwork (non-project branding visual) -->
+        <div
+          class="absolute right-0 top-1/2 -translate-y-1/2 w-[min(780px,92vw)] lg:w-[52vw] max-w-[780px] aspect-square pointer-events-none opacity-65 lg:opacity-85 mix-blend-multiply select-none"
+          aria-hidden="true"
+        >
+          <img
+            src="assets/images/hero-abstract.svg"
+            alt=""
+            width="1200"
+            height="1200"
+            fetchpriority="high"
+            decoding="async"
+            class="w-full h-full object-contain"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-brand-canvas via-brand-canvas/40 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-8 py-14 sm:py-20 lg:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end">
+            <!-- Main Headline & Intro -->
+            <div class="lg:col-span-9">
+              <p class="font-mono text-xs sm:text-sm uppercase tracking-[0.22em] text-brand-accent mb-6">
+                PERSONAL PORTFOLIO / V7 — 2026
+              </p>
+
+              <h1
+                class="font-bold uppercase tracking-[-0.04em] leading-[0.88] text-[clamp(2.25rem,9.2vw,9rem)] text-brand-ink select-none"
+              >
+                <span class="block">ENGINEERING</span>
+                <span class="block text-stroke">INTELLIGENCE.</span>
+              </h1>
+
+              <div class="mt-8 sm:mt-10 max-w-2xl space-y-4">
+                <div>
+                  <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-ink font-semibold">
+                    MUGILAN GC
+                  </p>
+                  <p class="font-mono text-xs sm:text-sm text-brand-accent mt-1 font-medium">
+                    AI Engineer · Full Stack Developer · Technology Risk Analyst
+                  </p>
+                </div>
+
+                <p class="text-base sm:text-lg text-[#3D3A34] leading-relaxed">
+                  I build intelligent digital systems at the intersection of artificial intelligence,
+                  software engineering, and technology governance. My work focuses on agentic AI,
+                  scalable full-stack applications, retrieval-augmented generation, and trustworthy
+                  technology.
+                </p>
+
+                <div class="pt-3 flex flex-wrap items-center gap-3 sm:gap-4">
+                  <a
+                    href="#work"
+                    class="inline-flex items-center gap-2.5 px-6 py-3.5 bg-brand-ink text-brand-canvas font-mono text-xs font-semibold uppercase tracking-[0.16em] hover:bg-brand-accent transition-colors"
+                  >
+                    <span>Explore My Work</span>
+                    <iconify-icon icon="lucide:arrow-down-right" width="15" height="15" aria-hidden="true"></iconify-icon>
+                  </a>
+
+                  <a
+                    href="assets/resume/Mugilan_GC.pdf"
+                    download="Mugilan_GC.pdf"
+                    class="inline-flex items-center gap-2.5 px-6 py-3.5 border border-brand-border bg-brand-beige text-brand-ink font-mono text-xs uppercase tracking-[0.16em] hover:border-brand-accent hover:text-brand-accent transition-colors"
+                  >
+                    <iconify-icon icon="lucide:download" width="15" height="15" aria-hidden="true"></iconify-icon>
+                    <span>Download Resume</span>
+                  </a>
+
+                  <button
+                    type="button"
+                    data-open-resume
+                    class="inline-flex items-center gap-2 px-4 py-3.5 font-mono text-xs uppercase tracking-[0.16em] text-brand-muted hover:text-brand-accent transition-colors"
+                  >
+                    <iconify-icon icon="lucide:eye" width="15" height="15" aria-hidden="true"></iconify-icon>
+                    <span>Preview PDF</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Professional Status Widget -->
+            <div class="lg:col-span-3 flex lg:justify-end">
+              <div
+                class="w-full sm:max-w-xs border border-brand-border bg-brand-beige/90 backdrop-blur-sm p-5 space-y-3"
+              >
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-muted">
+                    PROFESSIONAL STATUS
+                  </span>
+                  <span class="inline-flex items-center gap-2" aria-label="Active status">
+                    <span
+                      class="w-2.5 h-2.5 rounded-full bg-emerald-600 status-pulse-dot"
+                      aria-hidden="true"
+                    ></span>
+                  </span>
+                </div>
+                <div class="border-t border-brand-border pt-3 space-y-1">
+                  <p class="text-sm font-semibold text-brand-ink">Currently at EY</p>
+                  <p class="font-mono text-xs text-brand-accent font-medium">Technology Risk Analyst</p>
+                  <p class="font-mono text-xs text-brand-muted">Coimbatore, India</p>
+                </div>
+                <p class="font-mono text-[11px] text-brand-muted pt-2 border-t border-brand-border">
+                  Building intelligent, scalable, and trustworthy digital systems.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 02: CORE ENGINEERING DOMAINS (FEATURED TRIPLETS)
+           ========================================================= -->
+      <section aria-labelledby="domains-heading" class="border-b border-brand-border bg-brand-beige/35">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-16 sm:py-20">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-on-scroll">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                01 // CORE DOMAINS
+              </p>
+              <h2 id="domains-heading" class="text-2xl sm:text-4xl font-bold uppercase tracking-tight">
+                Engineering Focus Areas
+              </h2>
+            </div>
+            <p class="font-mono text-xs uppercase tracking-[0.16em] text-brand-muted">
+              AI SYSTEMS · FULL-STACK ARCHITECTURE · GOVERNANCE
+            </p>
+          </div>
+
+          <div
+            id="domainsGrid"
+            class="grid grid-cols-1 md:grid-cols-3 gap-px bg-brand-border border border-brand-border"
+          ></div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 03: TECHNICAL EXPERTISE GRID
+           ========================================================= -->
+      <section id="expertise" aria-labelledby="expertise-heading" class="border-b border-brand-border">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-20 sm:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-12 reveal-on-scroll">
+            <div class="lg:col-span-7">
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                02 // CAPABILITIES MATRIX
+              </p>
+              <h2 id="expertise-heading" class="text-3xl sm:text-5xl font-bold uppercase tracking-tight">
+                Technical Expertise
+              </h2>
+            </div>
+            <div class="lg:col-span-5 flex items-end">
+              <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                Verified engineering stack spanning generative AI pipelines, full-stack web
+                services, vector &amp; relational databases, and enterprise technology risk controls.
+              </p>
+            </div>
+          </div>
+
+          <div
+            id="expertiseGrid"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-brand-border border border-brand-border"
+          ></div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 04: ENGINEERING SHOWCASE (UNICORN STUDIO + FALLBACK)
+           ========================================================= -->
+      <section
+        aria-labelledby="showcase-heading"
+        class="relative min-h-[480px] sm:min-h-[560px] border-b border-brand-border overflow-hidden flex items-center justify-center bg-brand-beige"
+      >
+        <!-- Static Visual Fallback -->
+        <div class="absolute inset-0 showcase-fallback-bg" aria-hidden="true">
+          <div
+            class="absolute top-1/2 left-1/2 w-[420px] h-[420px] sm:w-[560px] sm:h-[560px] rounded-full border border-brand-accent/25 showcase-orbit pointer-events-none"
+          ></div>
+          <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[260px] h-[260px] sm:w-[340px] sm:h-[340px] rounded-full border border-brand-border pointer-events-none"
+          ></div>
+        </div>
+
+        <!-- UnicornStudio Interactive Background Layer -->
+        <div
+          id="unicornShowcaseCanvas"
+          data-us-project="bKN5upvoulAmWvInmHza"
+          class="absolute inset-0 w-full h-full pointer-events-none opacity-30 mix-blend-multiply"
+          aria-hidden="true"
+        ></div>
+
+        <!-- Overlay & Centered Launch Control -->
+        <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-8 py-20 text-center">
+          <p class="font-mono text-xs uppercase tracking-[0.24em] text-brand-accent mb-4">
+            03 // INTERACTIVE ARCHITECTURE DECK
+          </p>
+          <h2
+            id="showcase-heading"
+            class="text-3xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-tight text-brand-ink"
+          >
+            BEHIND THE ENGINEERING.
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-[#3D3A34] max-w-xl mx-auto">
+            “Exploring the intersection of intelligence, engineering, and trust.”
+          </p>
+
+          <div class="mt-10 flex flex-col items-center gap-4">
+            <button
+              type="button"
+              id="openShowcaseBtn"
+              aria-label="Open Behind the Engineering Interactive Showcase"
+              class="group relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border border-brand-ink/30 bg-brand-canvas/85 backdrop-blur-md hover:bg-brand-ink hover:border-brand-ink flex items-center justify-center transition-all duration-300 hover:scale-105 shadow-sm"
+            >
+              <iconify-icon
+                icon="lucide:play"
+                width="28"
+                height="28"
+                class="translate-x-0.5 text-brand-ink group-hover:text-brand-canvas transition-colors"
+                aria-hidden="true"
+              ></iconify-icon>
+            </button>
+            <span class="font-mono text-xs uppercase tracking-[0.18em] text-brand-muted">
+              Launch Interactive Architecture Walkthrough
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 05: SIGNATURE WORK — FEATURED & ADDITIONAL PROJECTS
+           ========================================================= -->
+      <section id="work" aria-labelledby="work-heading" class="border-b border-brand-border">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-20 sm:py-24">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal-on-scroll">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                04 // SIGNATURE WORK
+              </p>
+              <h2 id="work-heading" class="text-3xl sm:text-5xl font-bold uppercase tracking-tight">
+                Selected Engineering Systems
+              </h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <button
+                type="button"
+                id="workOpenExplorerBtn"
+                class="inline-flex items-center gap-2 px-4 py-2.5 border border-brand-border bg-brand-beige hover:border-brand-accent hover:text-brand-accent font-mono text-xs uppercase tracking-[0.14em] transition-colors"
+              >
+                <iconify-icon icon="lucide:layers" width="14" height="14" aria-hidden="true"></iconify-icon>
+                <span>Explore All 11 Projects</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Signature Asymmetric Case Compositions -->
+          <div id="signatureWorkContainer" class="space-y-12"></div>
+
+          <!-- Additional Verified Engineering & Open Source Builds -->
+          <div class="mt-20 pt-16 border-t border-brand-border">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 reveal-on-scroll">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                  ADDITIONAL BUILDS // VERIFIED REPOSITORIES
+                </p>
+                <h3 class="text-2xl sm:text-3xl font-bold uppercase tracking-tight">
+                  Open-Source &amp; Applied Systems
+                </h3>
+              </div>
+              <p class="font-mono text-xs text-brand-muted">
+                Select any system to inspect architecture &amp; engineering decisions.
+              </p>
+            </div>
+
+            <div
+              id="additionalProjectsGrid"
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-brand-border border border-brand-border"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 06: PROFESSIONAL EXPERIENCE
+           ========================================================= -->
+      <section id="experience" aria-labelledby="experience-heading" class="border-b border-brand-border bg-brand-beige/35">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-20 sm:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-14 reveal-on-scroll">
+            <div class="lg:col-span-7">
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                05 // CAREER TRAJECTORY
+              </p>
+              <h2 id="experience-heading" class="text-3xl sm:text-5xl font-bold uppercase tracking-tight">
+                THE ENGINEERING JOURNEY.
+              </h2>
+            </div>
+            <div class="lg:col-span-5 flex items-end">
+              <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                Bridging full-stack software engineering, applied generative AI development, and
+                enterprise technology risk governance.
+              </p>
+            </div>
+          </div>
+
+          <div
+            id="experienceTimeline"
+            class="border border-brand-border divide-y divide-brand-border bg-brand-canvas"
+          ></div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 07: RESEARCH, PUBLICATIONS & CREDENTIALS
+           ========================================================= -->
+      <section id="research" aria-labelledby="research-heading" class="border-b border-brand-border">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-20 sm:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12 reveal-on-scroll">
+            <div class="lg:col-span-7">
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                06 // PUBLICATIONS &amp; CREDENTIALS
+              </p>
+              <h2 id="research-heading" class="text-3xl sm:text-5xl font-bold uppercase tracking-tight">
+                Research &amp; Credentials
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="relative overflow-hidden border border-brand-border bg-brand-beige h-32 group">
+                <img
+                  src="assets/images/editorial-research.svg"
+                  alt="Decorative architectural diagram for research and credentials"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-85"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-beige via-brand-beige/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 font-mono text-[11px] uppercase tracking-[0.18em] text-brand-ink">
+                  PUBLICATIONS · CERTIFICATIONS · ACADEMIC FOUNDATION
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="credentialsGrid"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-brand-border border border-brand-border"
+          ></div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 08: PROFESSIONAL MILESTONES SLIDER
+           ========================================================= -->
+      <section aria-labelledby="milestones-heading" class="border-b border-brand-border bg-brand-beige/40">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-20 sm:py-24">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-on-scroll">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                07 // VERIFIED MILESTONES
+              </p>
+              <h2 id="milestones-heading" class="text-3xl sm:text-4xl font-bold uppercase tracking-tight">
+                Professional Milestones
+              </h2>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button
+                type="button"
+                id="milestonePrev"
+                aria-label="Previous milestone"
+                class="w-10 h-10 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+              >
+                <iconify-icon icon="lucide:arrow-left" width="16" height="16" aria-hidden="true"></iconify-icon>
+              </button>
+              <button
+                type="button"
+                id="milestoneNext"
+                aria-label="Next milestone"
+                class="w-10 h-10 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+              >
+                <iconify-icon icon="lucide:arrow-right" width="16" height="16" aria-hidden="true"></iconify-icon>
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="milestonesContainer"
+            tabindex="0"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Professional Milestones"
+            class="border border-brand-border bg-brand-canvas"
+          >
+            <!-- Slide viewport using absolute inset-0 & transition-all duration-500 -->
+            <div
+              id="milestonesViewport"
+              class="relative min-h-[270px] sm:min-h-[240px] p-6 sm:p-10 overflow-hidden"
+            ></div>
+
+            <!-- Avatar / Badge Navigation Controls -->
+            <div
+              id="milestonesNav"
+              class="grid grid-cols-2 sm:grid-cols-5 border-t border-brand-border divide-y sm:divide-y-0 sm:divide-x divide-brand-border"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 09: GITHUB ACTIVITY & OPEN SOURCE
+           ========================================================= -->
+      <section id="github" aria-labelledby="github-heading" class="border-b border-brand-border">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-20 sm:py-24">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-on-scroll">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent mb-2">
+                08 // PUBLIC REPOSITORIES
+              </p>
+              <h2 id="github-heading" class="text-3xl sm:text-5xl font-bold uppercase tracking-tight">
+                GitHub &amp; Open Source
+              </h2>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <span
+                id="githubSourceBadge"
+                class="font-mono text-[11px] uppercase tracking-[0.15em] px-3 py-2 border border-brand-border bg-brand-beige text-brand-muted"
+              >
+                Loading GitHub status...
+              </span>
+              <a
+                href="https://github.com/thisismugil"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-ink text-brand-canvas font-mono text-xs font-semibold uppercase tracking-[0.14em] hover:bg-brand-accent transition-colors"
+              >
+                <iconify-icon icon="lucide:github" width="15" height="15" aria-hidden="true"></iconify-icon>
+                <span>View GitHub Profile</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Profile Summary Strip -->
+          <div
+            id="githubProfileBar"
+            class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-brand-border border border-brand-border mb-8"
+          ></div>
+
+          <!-- Repository Grid -->
+          <div
+            id="githubRepoGrid"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-brand-border border border-brand-border"
+          ></div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 10: CONTACT
+           ========================================================= -->
+      <section id="contact" aria-labelledby="contact-heading" class="border-b border-brand-border bg-brand-beige/55">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-24 sm:py-32">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+            <div class="lg:col-span-8 reveal-on-scroll">
+              <p class="font-mono text-xs uppercase tracking-[0.22em] text-brand-accent mb-4">
+                09 // INITIATE COLLABORATION
+              </p>
+              <h2
+                id="contact-heading"
+                class="font-bold uppercase tracking-[-0.04em] leading-[0.9] text-[clamp(2.5rem,7.8vw,7rem)] text-brand-ink"
+              >
+                <span class="block">LET'S BUILD</span>
+                <span class="block text-stroke">WHAT'S NEXT.</span>
+              </h2>
+              <p class="mt-6 text-base sm:text-lg text-[#3D3A34] max-w-2xl leading-relaxed">
+                “Interested in intelligent systems, software engineering, AI governance, and
+                meaningful technology collaborations.”
+              </p>
+
+              <div class="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+                <a
+                  href="mailto:mugil1206@gmail.com"
+                  class="inline-flex items-center gap-2.5 px-6 py-3.5 bg-brand-ink text-brand-canvas font-mono text-xs font-semibold uppercase tracking-[0.16em] hover:bg-brand-accent transition-colors"
+                >
+                  <iconify-icon icon="lucide:mail" width="15" height="15" aria-hidden="true"></iconify-icon>
+                  <span>mugil1206@gmail.com</span>
+                </a>
+
+                <button
+                  type="button"
+                  id="copyEmailBtn"
+                  class="inline-flex items-center gap-2 px-5 py-3.5 border border-brand-border bg-brand-canvas text-brand-ink font-mono text-xs uppercase tracking-[0.16em] hover:border-brand-accent hover:text-brand-accent transition-colors"
+                >
+                  <iconify-icon icon="lucide:copy" width="15" height="15" aria-hidden="true"></iconify-icon>
+                  <span id="copyEmailLabel">Copy Email</span>
+                </button>
+              </div>
+              <p id="copyEmailStatus" class="sr-only" aria-live="polite"></p>
+            </div>
+
+            <div class="lg:col-span-4 space-y-px bg-brand-border border border-brand-border reveal-on-scroll">
+              <a
+                href="https://www.linkedin.com/in/mugilangc12"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center justify-between p-4 bg-brand-canvas hover:bg-brand-beige transition-colors group"
+              >
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-muted">
+                    LinkedIn
+                  </p>
+                  <p class="text-sm font-medium text-brand-ink group-hover:text-brand-accent transition-colors">
+                    /in/mugilangc12
+                  </p>
+                </div>
+                <iconify-icon
+                  icon="lucide:arrow-up-right"
+                  width="16"
+                  height="16"
+                  class="text-brand-muted group-hover:text-brand-accent"
+                  aria-hidden="true"
+                ></iconify-icon>
+              </a>
+
+              <a
+                href="https://github.com/thisismugil"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center justify-between p-4 bg-brand-canvas hover:bg-brand-beige transition-colors group"
+              >
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-muted">
+                    GitHub
+                  </p>
+                  <p class="text-sm font-medium text-brand-ink group-hover:text-brand-accent transition-colors">
+                    @thisismugil
+                  </p>
+                </div>
+                <iconify-icon
+                  icon="lucide:arrow-up-right"
+                  width="16"
+                  height="16"
+                  class="text-brand-muted group-hover:text-brand-accent"
+                  aria-hidden="true"
+                ></iconify-icon>
+              </a>
+
+              <a
+                href="https://leetcode.com/u/thisismugil"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center justify-between p-4 bg-brand-canvas hover:bg-brand-beige transition-colors group"
+              >
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-muted">
+                    LeetCode
+                  </p>
+                  <p class="text-sm font-medium text-brand-ink group-hover:text-brand-accent transition-colors">
+                    /u/thisismugil
+                  </p>
+                </div>
+                <iconify-icon
+                  icon="lucide:arrow-up-right"
+                  width="16"
+                  height="16"
+                  class="text-brand-muted group-hover:text-brand-accent"
+                  aria-hidden="true"
+                ></iconify-icon>
+              </a>
+
+              <button
+                type="button"
+                data-open-resume
+                class="w-full flex items-center justify-between p-4 bg-brand-canvas hover:bg-brand-beige transition-colors group text-left"
+              >
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-muted">
+                    Curriculum Vitae
+                  </p>
+                  <p class="text-sm font-medium text-brand-ink group-hover:text-brand-accent transition-colors">
+                    Mugilan_GC.pdf
+                  </p>
+                </div>
+                <iconify-icon
+                  icon="lucide:file-text"
+                  width="16"
+                  height="16"
+                  class="text-brand-muted group-hover:text-brand-accent"
+                  aria-hidden="true"
+                ></iconify-icon>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Uneven Kanvas editorial spacing preserved) -->
+    <footer class="relative z-10 bg-brand-canvas">
+      <div class="max-w-[1600px] mx-auto px-4 sm:px-8 py-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-brand-border">
+          <div class="lg:col-span-5 space-y-3">
+            <a href="#home" class="inline-block text-2xl font-bold tracking-tighter text-brand-ink">
+              MG<span class="text-brand-accent">.</span>
+            </a>
+            <p class="text-sm text-brand-muted max-w-sm">
+              MUGILAN GC — Building intelligent, scalable, and trustworthy digital systems from
+              Coimbatore, Tamil Nadu, India.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-6">
+            <div class="space-y-2.5">
+              <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-muted mb-3">
+                Index
+              </p>
+              <a href="#home" class="block font-mono text-xs text-brand-ink/80 hover:text-brand-accent">
+                01 / Home
+              </a>
+              <a href="#work" class="block font-mono text-xs text-brand-ink/80 hover:text-brand-accent">
+                02 / Work
+              </a>
+            </div>
+            <div class="space-y-2.5">
+              <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-muted mb-3">
+                Practice
+              </p>
+              <a href="#expertise" class="block font-mono text-xs text-brand-ink/80 hover:text-brand-accent">
+                03 / Expertise
+              </a>
+              <a href="#experience" class="block font-mono text-xs text-brand-ink/80 hover:text-brand-accent">
+                04 / Experience
+              </a>
+              <a href="#research" class="block font-mono text-xs text-brand-ink/80 hover:text-brand-accent">
+                05 / Research
+              </a>
+            </div>
+            <div class="space-y-2.5 col-span-2 sm:col-span-1">
+              <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-muted mb-3">
+                Connect
+              </p>
+              <a href="#github" class="block font-mono text-xs text-brand-ink/80 hover:text-brand-accent">
+                06 / GitHub
+              </a>
+              <a href="#contact" class="block font-mono text-xs text-brand-ink/80 hover:text-brand-accent">
+                07 / Contact
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-muted">
+            © 2026 MUGILAN GC. PORTFOLIO — V7 EDITION.
+          </p>
+          <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-accent">
+            DESIGNED WITH INTENT. ENGINEERED WITH PURPOSE.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button (Visible when window.scrollY > 300) -->
+    <button
+      type="button"
+      id="backToTopBtn"
+      aria-label="Back to top"
+      class="fixed bottom-6 right-6 z-40 w-11 h-11 border border-brand-border bg-brand-canvas/95 backdrop-blur-md text-brand-ink hover:border-brand-accent hover:text-brand-accent shadow-sm flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300"
+    >
+      <iconify-icon icon="lucide:arrow-up" width="18" height="18" aria-hidden="true"></iconify-icon>
+    </button>
+
+    <!-- =========================================================
+         PROJECT CASE STUDY MODAL
+         ========================================================= -->
+    <div
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="projectModalTitle"
+      aria-hidden="true"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-brand-ink/45 backdrop-blur-md"
+    >
+      <div
+        class="relative w-full max-w-4xl max-h-[90vh] bg-brand-canvas border border-brand-border flex flex-col overflow-hidden shadow-2xl"
+      >
+        <div class="px-6 py-4 border-b border-brand-border bg-brand-beige/60 flex items-center justify-between gap-4 shrink-0">
+          <div>
+            <p id="projectModalCategory" class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-accent"></p>
+            <h3 id="projectModalTitle" class="text-lg sm:text-xl font-bold uppercase tracking-tight text-brand-ink"></h3>
+          </div>
+          <button
+            type="button"
+            id="closeProjectModal"
+            aria-label="Close Project Case Study"
+            class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors shrink-0"
+          >
+            <iconify-icon icon="lucide:x" width="18" height="18" aria-hidden="true"></iconify-icon>
+          </button>
+        </div>
+
+        <div id="projectModalBody" class="p-6 sm:p-8 overflow-y-auto custom-scrollbar space-y-6"></div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         ENGINEERING SHOWCASE LIGHTBOX (SLIDE DECK)
+         ========================================================= -->
+    <div
+      id="showcaseModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="showcaseModalTitle"
+      aria-hidden="true"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-8 bg-brand-ink/50 backdrop-blur-md"
+    >
+      <div
+        class="relative w-full max-w-5xl max-h-[90vh] bg-brand-canvas border border-brand-border flex flex-col overflow-hidden shadow-2xl"
+      >
+        <div class="px-6 py-4 border-b border-brand-border bg-brand-beige/60 flex items-center justify-between gap-4 shrink-0">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-accent">
+              BEHIND THE ENGINEERING // ARCHITECTURE WALKTHROUGH
+            </p>
+            <h3 id="showcaseModalTitle" class="text-base sm:text-lg font-bold uppercase tracking-tight text-brand-ink">
+              System Architecture &amp; Technical Highlights
+            </h3>
+          </div>
+          <button
+            type="button"
+            id="closeShowcaseModal"
+            aria-label="Close Architecture Showcase"
+            class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+          >
+            <iconify-icon icon="lucide:x" width="18" height="18" aria-hidden="true"></iconify-icon>
+          </button>
+        </div>
+
+        <div id="showcaseSlideBody" class="p-6 sm:p-10 overflow-y-auto custom-scrollbar flex-1"></div>
+
+        <div class="px-6 py-4 border-t border-brand-border bg-brand-beige/40 flex items-center justify-between gap-4 shrink-0">
+          <span id="showcaseSlideCounter" class="font-mono text-xs text-brand-muted">01 / 04</span>
+          <div class="flex items-center gap-2">
+            <button
+              type="button"
+              id="showcasePrevBtn"
+              aria-label="Previous architecture slide"
+              class="px-4 py-2 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent font-mono text-xs uppercase tracking-wider transition-colors"
+            >
+              Prev
+            </button>
+            <button
+              type="button"
+              id="showcaseNextBtn"
+              aria-label="Next architecture slide"
+              class="px-4 py-2 bg-brand-ink text-brand-canvas font-mono text-xs font-semibold uppercase tracking-wider hover:bg-brand-accent transition-colors"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         RESUME VIEWER & DOWNLOAD MODAL
+         ========================================================= -->
+    <div
+      id="resumeModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="resumeModalTitle"
+      aria-hidden="true"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-brand-ink/45 backdrop-blur-md"
+    >
+      <div
+        class="relative w-full max-w-5xl h-[88vh] bg-brand-canvas border border-brand-border flex flex-col overflow-hidden shadow-2xl"
+      >
+        <div class="px-6 py-4 border-b border-brand-border bg-brand-beige/60 flex flex-wrap items-center justify-between gap-3 shrink-0">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-accent">
+              CURRICULUM VITAE // VERIFIED PDF
+            </p>
+            <h3 id="resumeModalTitle" class="text-base sm:text-lg font-bold uppercase tracking-tight text-brand-ink">
+              Mugilan_GC.pdf
+            </h3>
+          </div>
+          <div class="flex items-center gap-2">
+            <a
+              href="assets/resume/Mugilan_GC.pdf"
+              download="Mugilan_GC.pdf"
+              class="inline-flex items-center gap-2 px-4 py-2 bg-brand-ink text-brand-canvas font-mono text-xs font-semibold uppercase tracking-wider hover:bg-brand-accent transition-colors"
+            >
+              <iconify-icon icon="lucide:download" width="14" height="14" aria-hidden="true"></iconify-icon>
+              <span>Download PDF</span>
+            </a>
+            <a
+              href="assets/resume/Mugilan_GC.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-3.5 py-2 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent font-mono text-xs uppercase tracking-wider transition-colors"
+            >
+              <iconify-icon icon="lucide:external-link" width="14" height="14" aria-hidden="true"></iconify-icon>
+              <span class="hidden sm:inline">Open Tab</span>
+            </a>
+            <button
+              type="button"
+              id="closeResumeModal"
+              aria-label="Close Resume Viewer"
+              class="w-9 h-9 border border-brand-border bg-brand-canvas hover:border-brand-accent hover:text-brand-accent flex items-center justify-center transition-colors"
+            >
+              <iconify-icon icon="lucide:x" width="18" height="18" aria-hidden="true"></iconify-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex-1 bg-brand-beige relative">
+          <iframe
+            id="resumeIframe"
+            title="Mugilan GC Resume PDF Preview"
+            src="assets/resume/Mugilan_GC.pdf"
+            class="w-full h-full border-0"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

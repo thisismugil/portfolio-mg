@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <rect width="800" height="1000" fill="#F3EFE7"/>
+  <defs>
+    <radialGradient id="aiGlowLight" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#DFD1BA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F3EFE7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#aiGlowLight)"/>
+  <g stroke="#B8AA95" stroke-width="1.3">
+    <line x1="140" y1="220" x2="400" y2="420"/>
+    <line x1="660" y1="220" x2="400" y2="420"/>
+    <line x1="120" y1="520" x2="400" y2="420"/>
+    <line x1="680" y1="520" x2="400" y2="420"/>
+    <line x1="220" y1="760" x2="400" y2="420"/>
+    <line x1="580" y1="760" x2="400" y2="420"/>
+    <line x1="140" y1="220" x2="660" y2="220"/>
+    <line x1="120" y1="520" x2="220" y2="760"/>
+    <line x1="680" y1="520" x2="580" y2="760"/>
+    <line x1="220" y1="760" x2="580" y2="760"/>
+  </g>
+  <circle cx="400" cy="420" r="190" stroke="#8A5A2B" stroke-opacity="0.45" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="420" r="95" stroke="#181715" stroke-opacity="0.25"/>
+  <g fill="#8A5A2B">
+    <circle cx="400" cy="420" r="10"/>
+    <circle cx="140" cy="220" r="6"/>
+    <circle cx="660" cy="220" r="6"/>
+    <circle cx="120" cy="520" r="6"/>
+    <circle cx="680" cy="520" r="6"/>
+    <circle cx="220" cy="760" r="6"/>
+    <circle cx="580" cy="760" r="6"/>
+  </g>
+  <text x="64" y="88" fill="#6B6459" font-family="monospace" font-size="14" letter-spacing="3">DOMAIN 01 // NEURAL GRAPH &amp; RAG</text>
+</svg>

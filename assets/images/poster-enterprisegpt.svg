@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+  <rect width="1200" height="900" fill="#F3EFE7"/>
+  <g stroke="#D6CBB8" stroke-width="1.2">
+    <rect x="100" y="140" width="220" height="620" fill="#FAFAF8" fill-opacity="0.5"/>
+    <rect x="360" y="140" width="220" height="620" fill="#FAFAF8" fill-opacity="0.5"/>
+    <rect x="620" y="140" width="220" height="620" fill="#FAFAF8" fill-opacity="0.5"/>
+    <rect x="880" y="140" width="220" height="620" fill="#FAFAF8" fill-opacity="0.5"/>
+  </g>
+  <g stroke="#8A5A2B" stroke-opacity="0.55" stroke-width="1.6">
+    <path d="M160 450 H360 M580 450 H620 M840 450 H940"/>
+    <circle cx="210" cy="450" r="44"/>
+    <circle cx="470" cy="450" r="64"/>
+    <circle cx="730" cy="450" r="84"/>
+    <circle cx="990" cy="450" r="44"/>
+  </g>
+  <text x="100" y="96" fill="#6B6459" font-family="monospace" font-size="14" letter-spacing="4">CASE POSTER 01 // RAG RETRIEVAL PIPELINE</text>
+</svg>
